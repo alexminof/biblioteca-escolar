@@ -1,4 +1,4 @@
-/* Catalogo inicial generado a partir de la planilla de inventario de libros 2025.
+/* Catálogo inicial generado a partir de la planilla de inventario de libros 2025.
    No editar a mano: la app guarda los cambios en el navegador. */
 window.SEED_BOOKS = [
 {"title": "1810 La otra historia de nuestra Revolucion", "author": "Pigna, Felipe", "category": "Textos escolares", "publisher": "Bs.As.;Planeta, 2010", "year": "2010", "copiesTotal": 3, "id": "b0001", "notes": ""},
