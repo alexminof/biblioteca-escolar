@@ -1,0 +1,19 @@
+# Dependencies and local environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local data and source documents
+*.pdf
+*.json
+!package.json
+!package-lock.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
