@@ -94,6 +94,13 @@ python3 -m venv .venv
 
 El PDF no se distribuye con el proyecto.
 
+## Problemas frecuentes
+
+- **`index.html` se abre en el Bloc de notas u otro programa**: haz clic derecho sobre el archivo → **Abrir con** → Microsoft Edge o Google Chrome.
+- **No aparecen los datos en otra computadora**: los datos no se sincronizan solos. Usa **Respaldo → Descargar copia** en el equipo original y **Restaurar copia** en el nuevo.
+- **Se borraron los datos del navegador**: restaura la última copia `.json` desde **Respaldo**.
+- **El navegador muestra una advertencia al abrir el archivo**: es una página local, no un instalador. Verifica que provenga de este repositorio y que no tenga conexión a internet.
+
 ## Limitaciones
 
 - Está pensada para **un equipo a la vez**. No sincroniza datos entre computadoras.
